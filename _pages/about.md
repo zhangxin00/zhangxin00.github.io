@@ -23,7 +23,7 @@ Office: CS Department, Room 212-2
 I am always looking for self-motivated students interested in systems security and computer architecture. Please feel free to email me if you are interested in working with me.
 </font>
 
-(Please note that international applicants are required to submit [Chinese Proficiency Test certificates](https://istudy.sdu.edu.cn/info/1282/3967.htm) )
+(Please note that emails from international applicants without an attached [HSK certificate](https://istudy.sdu.edu.cn/info/1282/3967.htm) will not receive a response.)
 
 
 
