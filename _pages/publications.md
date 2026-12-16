@@ -17,7 +17,7 @@ Publications Ranking Statistics: 18 CCF-A papers (7 first-author，2 co-first au
 {% include base_path %}
 
 - <sub> [CHES 2027] Inside the GE-War Challenge: Methodological Innovation and Practical Lessons for Side-Channel Analysis
-  Shivam Bhasin, Harishma Boyapally, Aron Gohr, Dirmanto Jap, Friederike Laus, Suseong Lee, Chang Liu, Logan Reichling, Qingni Shen, Xiaolei Shi, Qianmei Wu, Xingyu Xie, Yingte Xu, Trevor Yap, Xin Zhang, Yuhui Zhang, Zhiyuan Zhang (Alphabetical Order)
+  Shivam Bhasin, Harishma Boyapally, Aron Gohr, Dirmanto Jap, Friederike Laus, Suseong Lee, Chang Liu, Logan Reichling, Qingni Shen, Xiaolei Shi, Qianmei Wu, Xingyu Xie, Yingte Xu, Trevor Yap, **Xin Zhang**, Yuhui Zhang, Zhiyuan Zhang (Alphabetical Order)
   IACR Transactions on Cryptographic Hardware and Embedded Systems (CCF-B / CORE-A) <br/>
              
 - <sub> [APPT 2026] **Pitfall: Uncovering and Exploiting the Store Forwarding Predictor on Intel CPUs**  <br/>
