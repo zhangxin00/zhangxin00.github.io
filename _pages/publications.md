@@ -7,11 +7,11 @@ author_profile: true
 
 In the past few years, I have been dedicating my efforts to publish papers on top-tier conferences in computer architecture (MICRO, ISCA, HPCA, and ASPLOS) and security (CCS, IEEE S&P, USENIX Security, and NDSS). I also contribute to other well-regarded conferences in hardware/system security (e.g., DAC, DATE, EuroSys, and CHES). 
 
-Publications at Conferences (17 papers): ISCA ('26 x 2), HPCA ('26, '24), USENIX Security ('26, '25), ASPLOS ('25), DAC ('26 x 2, '25 × 3, '24), EuroSys ('26), CHES (‘27, '25), DATE ('25), APPT ('26)
+Publications at Conferences (18 papers): ISCA ('26 x 2), HPCA ('26, '24), USENIX Security ('26, '25), ASPLOS ('25), DAC ('26 x 2, '25 × 3, '24), EuroSys ('26), CHES (‘27, '25), DATE ('25), APPT ('26)
 
 Publications at Journals (5 papers): TIFS ('25), TCAD ('25), TDSC ('26, '25), The Computer Journal ('24)
 
-Publications Ranking Statistics: 18 CCF-A papers (7 first-author，2 co-first author), 3 CCF-B papers
+Publications Ranking Statistics: 18 CCF-A papers (7 first-author，2 co-first author), 4 CCF-B papers
 
 
 {% include base_path %}
