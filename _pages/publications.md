@@ -7,7 +7,7 @@ author_profile: true
 
 In the past few years, I have been dedicating my efforts to publish papers on top-tier conferences in computer architecture (MICRO, ISCA, HPCA, and ASPLOS) and security (CCS, IEEE S&P, USENIX Security, and NDSS). I also contribute to other well-regarded conferences in hardware/system security (e.g., DAC, DATE, EuroSys, and CHES). 
 
-Publications at Conferences (17 papers): ISCA ('26 x 2), HPCA ('26, '24), USENIX Security ('26, '25), ASPLOS ('25), DAC ('26 x 2, '25 × 3, '24), EuroSys ('26), CHES ('25), DATE ('25), APPT ('26)
+Publications at Conferences (17 papers): ISCA ('26 x 2), HPCA ('26, '24), USENIX Security ('26, '25), ASPLOS ('25), DAC ('26 x 2, '25 × 3, '24), EuroSys ('26), CHES (‘27, '25), DATE ('25), APPT ('26)
 
 Publications at Journals (5 papers): TIFS ('25), TCAD ('25), TDSC ('26, '25), The Computer Journal ('24)
 
@@ -15,6 +15,11 @@ Publications Ranking Statistics: 18 CCF-A papers (7 first-author，2 co-first au
 
 
 {% include base_path %}
+
+- <sub> [CHES 2027] Inside the GE-War Challenge: Methodological Innovation and Practical Lessons for Side-Channel Analysis
+  Shivam Bhasin, Harishma Boyapally, Aron Gohr, Dirmanto Jap, Friederike Laus, Suseong Lee, Chang Liu, Logan Reichling, Qingni Shen, Xiaolei Shi, Qianmei Wu, Xingyu Xie, Yingte Xu, Trevor Yap, Xin Zhang, Yuhui Zhang, Zhiyuan Zhang (Alphabetical Order)
+  IACR Transactions on Cryptographic Hardware and Embedded Systems (CCF-B / CORE-A) <br/>
+             
 - <sub> [APPT 2026] **Pitfall: Uncovering and Exploiting the Store Forwarding Predictor on Intel CPUs**  <br/>
   Chang Liu, **Xin Zhang (corresponding author)**, Dapeng Ju, Yongqiang Lyu, Dongsheng Wang <br/>
   Advanced Parallel Programming Technologies (CCF-C, Hosted by China Computer Federation) <br/>
